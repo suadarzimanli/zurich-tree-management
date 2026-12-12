@@ -6,6 +6,12 @@ A research demonstrator for **street-tree service requests** in Zürich: citizen
 
 > **Disclaimer.** Independent research and teaching project. Not affiliated with, endorsed by or operated for the City of Zürich. Not for real reports.
 
+## Paper and analysis
+
+Paper: [paper/zurich-tree-management.pdf](paper/zurich-tree-management.pdf) (design study, working paper, not peer-reviewed).
+
+Using all 81,403 trees in the City's tree cadastre and all 59,330 official building addresses, a building address identifies a single street tree in only 14% of cases (median three candidates). Offering every tree within 10 m of a map tap keeps the intended tree in the list in at least 99.8% of street-tree taps with up to 8 m of touch error, while selecting the nearest tree automatically attaches the wrong tree in 26% of taps at 5 m of error. The analysis code, results and input-data checksums are in [`analysis/`](analysis/).
+
 ## What it does
 
 **For residents**
